@@ -1,0 +1,7 @@
+streamlit>=1.36
+ultralytics>=8.2
+pillow>=10.0
+opencv-python>=4.9
+pandas>=2.2
+numpy>=1.26
+pytest>=8.0
